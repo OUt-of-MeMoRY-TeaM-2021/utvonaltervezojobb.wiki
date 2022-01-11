@@ -1,1 +1,1 @@
-[Javadoc](https://starcatchernew.000webhostapp.com/)
+[Javadoc](http://reviboti.web.elte.hu/javadoc/)
