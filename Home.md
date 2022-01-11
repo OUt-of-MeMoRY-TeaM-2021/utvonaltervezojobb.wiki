@@ -3,9 +3,9 @@ A(z) OUt of MeMoRY a következő helyszínen és időpontban tartott értekezlet
 
 
 
-# Beadandó feladat
 
-Az alkalmazás specifikációja
+
+# Az alkalmazás specifikációja
 Egy útvonal tervező szoftver kivitelezésére megbízást kapott a OUt of MeMoRY csapata. Magyarország Kormánya áruszállító cégének megbízásából. A szoftver felépítését tekintve legyen egy jó felhasználható felület, amely látja az utakon lévő forgalom és egyéb akadályok meglétét. (Ezen az útszakaszon 5% esély adható a balesetek és egyéb hátráltató tényezőknek). Maga a szoftver felépítését tekintve átlátható, könnyen kezelhető és alacsony memóriaigényű és kevés adatforgalmat igényel.
 
 
