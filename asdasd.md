@@ -1,1 +1,0 @@
-[Osztalydiagram](https://kepkuldes.com/image/JyICUH)
