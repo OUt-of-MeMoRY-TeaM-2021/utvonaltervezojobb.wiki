@@ -9,3 +9,6 @@
 
 ## Jegyzőkönyv
 [Jegyzőkönyv](https://trello.com/c/rTmH6LPQ/8-jegyz%C5%91k%C3%B6nyv-ritk%C3%ADt%C3%A1s)
+
+## Gantt diagram
+[Gantt diagram](https://trello.com/c/Wu4ZMqQm/18-gantt-diagram)
