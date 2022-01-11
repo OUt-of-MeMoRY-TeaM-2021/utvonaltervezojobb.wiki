@@ -1,1 +1,1 @@
-[https://kepkuldes.com/image/JyICUH](asdasd)
+[Osztalydiagram](https://kepkuldes.com/image/JyICUH)
