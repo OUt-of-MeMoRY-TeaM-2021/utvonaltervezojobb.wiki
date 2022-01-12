@@ -26,7 +26,6 @@ Amennyiben a megrendelő elfogadja az alábbi feltételeket 24 órán belül kü
 * megfelelő színvilág felépítés a céghez
 * térkép
 * kiegészítő szövegek és ikonok
-* hátralévő kilométerek mutatása
 * időjárás viszonyok jelzése
 * vezetői és kezelői felület
 * baleset, meghibásodás és defekt esetén jelzés lehetősége a központnak
