@@ -10,6 +10,6 @@ A térkép kirajzolásánál ellenőrizzük, hogy a megfelelő értékre az elv�
 
 
 ## 3.	Teszteset
-* Irányítás
+* Irányítás:
 A teszteset azt vizsgálja, hogy a gépjármű  NUMPAD 6 gombnyomását követően, jobb oldali irányba indul-e.
 
